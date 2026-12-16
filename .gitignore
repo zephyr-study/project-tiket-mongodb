@@ -1,0 +1,9 @@
+tiket-mongodb/
+__pycache__/
+*.pyc
+.python-version
+.env
+data/raw/
+outputs/
+outputs/
+scripts/demo/

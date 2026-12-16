@@ -1,0 +1,147 @@
+[
+  {
+    "_id": "6b21358f08a76114d77de114",
+    "source_metadata": {
+      "source_dataset": "tobiasbueck/multilingual-customer-support-tickets:v10",
+      "source_file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "source_row_id": 10051,
+      "imported_at": "2026-12-15T12:41:47.183000",
+      "pii_masked": true
+    },
+    "ticket_content": {
+      "subject": "Benachrichtigung für die Integration von RapidMiner erforderlich",
+      "body": "Sehr geehrte Kundensupport, ich bitte Sie um umfassende Anleitungen zur Integration von RapidMiner in unsere SAAS-Projektmanagementlösung. Es wäre sehr hilfreich, wenn Sie mir den Schritt-für-Schritt-Prozess zur Verbindung des RapidMiner-Plattform mit den notwendigen API-Schlüsseln und Anmeldeinformationen beschreiben könnten. Darüber hinaus würde ich eine detaillierte Beschreibung des Verfahrens zu gerne erhalten, der die Konfiguration der Integration ermöglicht, um die spezifischen Anforderungen unseres Projekts zu erfüllen. Könnten Sie mir bitte Dokumentation und Ressourcen zur Integration liefern, die den Prozess beschreiben? Ich freue mich darauf, von Ihnen zu hören, sobald die RapidMiner-Lösung erfolgreich integriert ist. Vielen Dank für Ihre Unterstützung.",
+      "answer": "Kontaktieren Sie uns unter [REDACTED_PHONE] für Unterstützung"
+    },
+    "classification": {
+      "type": "Request",
+      "queue": "IT Support",
+      "priority": "medium",
+      "language": "de"
+    },
+    "version": 400,
+    "tags": [
+      "Integration",
+      "Documentation",
+      "Tech Support",
+      "Notification"
+    ]
+  },
+  {
+    "_id": "6b21358b08a76114d77dbd38",
+    "source_metadata": {
+      "source_dataset": "tobiasbueck/multilingual-customer-support-tickets:v10",
+      "source_file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "source_row_id": 871,
+      "imported_at": "2026-12-15T12:41:47.183000",
+      "pii_masked": false
+    },
+    "ticket_content": {
+      "subject": null,
+      "body": "Customer Support, I am requesting comprehensive integration instructions for Oracle Database 19c with Ruby on Rails 6.1, focusing on investment analytics. Could you supply step-by-step guidance for the integration process, including required configuration files, database connection setup, and troubleshooting advice? I would also appreciate recommended best practices and common pitfalls to watch out for. Furthermore, please suggest specific gems or libraries suitable for this integration. I look forward to your prompt response to ensure a successful integration.",
+      "answer": "Please provide detailed integration instructions and recommendations via email or phone call soon."
+    },
+    "classification": {
+      "type": "Request",
+      "queue": "Technical Support",
+      "priority": "high",
+      "language": "en"
+    },
+    "version": 52,
+    "tags": [
+      "Support",
+      "Documentation",
+      "Troubleshooting",
+      "Integration",
+      "Configuration",
+      "Database",
+      "Guidance",
+      "Best Practices"
+    ]
+  },
+  {
+    "_id": "6b21358d08a76114d77dca67",
+    "source_metadata": {
+      "source_dataset": "tobiasbueck/multilingual-customer-support-tickets:v10",
+      "source_file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "source_row_id": 4246,
+      "imported_at": "2026-12-15T12:41:47.183000",
+      "pii_masked": false
+    },
+    "ticket_content": {
+      "subject": "Update des Abrechnungsverfahrens",
+      "body": "Sehr geehrter Kundenservice, ich möchte eine Aktualisierung des Abrechnungsverfahrens für den Investment-Datenanalyse-Service anfragen. Die derzeitige Preisstruktur ist veraltet und spiegelt nicht mehr genau den Wert wider, den der Service bietet. Ich bitte Sie, den Abrechnungsprozess zu überarbeiten, um die Änderungen in der Preisgestaltung widerzuspiegeln. Dabei ist es wichtig, sicherzustellen, dass die Kunden weiterhin korrekt berechnet werden und der Service hochwertige Datenanalysen weiterhin bereitstellen kann. Ich halte ein Update für notwendig, um die langfristige Nachhaltigkeit der Dienstleistungen zu sichern und das Vertrauen der Kunden zu erhalten. Ich wäre dankbar, wenn Sie das Anliegen bezüglich der Aktualisierung des Abrechnungsverfahrens zeitnah prüfen könnten.",
+      "answer": "<name>, vielen Dank für Ihre E-Mail bezüglich der Aktualisierung des Abrechnungsverfahrens für den Investment-Datenanalyse-Service. Wir schätzen Ihr Feedback zur aktuellen Preisstruktur, um sicherzustellen, dass der Wert unseres Dienstes genau widergespiegelt wird. Eine schnelle Aktualisierung des Abrechnungsverfahrens ist möglich. Sollten Sie weitere Fragen oder Anliegen haben, zögern Sie bitte nicht, <tel_num> zu kontaktieren und Ihre Kontonummer <acc_num> anzugeben."
+    },
+    "classification": {
+      "type": "Change",
+      "queue": "Billing and Payments",
+      "priority": "high",
+      "language": "de"
+    },
+    "version": 52,
+    "tags": [
+      "Billing",
+      "Payment",
+      "Feature",
+      "Documentation"
+    ]
+  },
+  {
+    "_id": "6b21358b08a76114d77dba49",
+    "source_metadata": {
+      "source_dataset": "tobiasbueck/multilingual-customer-support-tickets:v10",
+      "source_file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "source_row_id": 120,
+      "imported_at": "2026-12-15T12:41:47.183000",
+      "pii_masked": false
+    },
+    "ticket_content": {
+      "subject": "Billing Discrepancy Across Multiple Items",
+      "body": "Dear Customer Support Team,\\n\\nI am reaching out to highlight a billing inconsistency observed in a recent invoice. After examining the charges for various purchased items, I notice some discrepancies that likely need clarification. The total amount billed matches the listed prices for each product, but it appears that some items may have been charged only once.\\n\\nI kindly ask for a thorough review of my account and a detailed explanation of the charges applied. It would be very helpful if you could provide an itemized statement that clearly indicates the costs associated with each product.",
+      "answer": "Thank you for contacting us regarding the billing issue on your recent invoice. To assist you further, please provide your account number and a copy of the invoice showing the specific charges in question. This will help us verify the charges and identify any duplicate or incorrect billing. Once we receive the details, we will promptly review and send you an itemized statement that includes all relevant taxes and fees. If an error is confirmed, we will inform you of the corrective actions taken and an estimated timeline for resolution."
+    },
+    "classification": {
+      "type": "Incident",
+      "queue": "Billing and Payments",
+      "priority": "high",
+      "language": "en"
+    },
+    "version": 51,
+    "tags": [
+      "Billing",
+      "Discrepancy",
+      "Invoice",
+      "Product",
+      "Refund"
+    ]
+  },
+  {
+    "_id": "6b21358b08a76114d77db9e5",
+    "source_metadata": {
+      "source_dataset": "tobiasbueck/multilingual-customer-support-tickets:v10",
+      "source_file": "aa_dataset-tickets-multi-lang-5-2-50-version.csv",
+      "source_row_id": 20,
+      "imported_at": "2026-12-15T12:41:47.183000",
+      "pii_masked": false
+    },
+    "ticket_content": {
+      "subject": "Proposal for Upgrades to Big Data Analytics Systems",
+      "body": "Dear Customer Support Team,\\n\\nI hope this message reaches you well. I am writing to request improvements to our existing big data analytics infrastructure. Our goal is to enhance support for advanced machine learning models developed in Python, enable automated rebalancing of investment portfolios, and customize ESG (Environmental, Social, and Governance) investment strategies tailored specifically for institutional clients.\\n\\nAt present, our system manages large data sets and aims to incorporate complex machine learning algorithms to deliver real-time analytics efficiently.",
+      "answer": "Thank you for sharing your upgrade proposals. To provide an accurate timeline for assessment, could you please specify the current setup of your platform and preferred technology stacks? This information will help us evaluate feasibility, required resources, and outline the subsequent steps."
+    },
+    "classification": {
+      "type": "Change",
+      "queue": "Technical Support",
+      "priority": "high",
+      "language": "en"
+    },
+    "version": 51,
+    "tags": [
+      "Product",
+      "Feature",
+      "Feedback",
+      "IT"
+    ]
+  }
+]
